@@ -1,37 +1,18 @@
 function mergeTwoLists(list1, list2){
-    if (!list1) return list2;
-    if (!list2) return list1;
-    
-    let head1 = list1;
-    let head2 = list2;
+    const dummy = new ListNode();
+    tail = dummy
 
-    let resHead = null;
-    let tail = resHead;
-    while(head1 !== null && head2 !== null){
-        if(head1.val <= head2.val){
-            if(!resHead) {
-                resHead = head1;
-                tail = resHead;
-            }
-            else {
-                tail.next = head1;        
-                tail = tail.next;
-                }
-            head1 = head1.next;
+    while(list1 && list2){
+        if(list1.val <= list2.val){
+            tail.next = list1;
+            list1 = list1.next;
         }else{
-            if(!resHead){
-                 resHead = head2;
-                 tail = resHead;
-            }
-            else {
-                tail.next = head2;        
-                tail = tail.next;
-            }
-            head2 = head2.next;
+            tail.next = list2;
+            list2 = list2.next;
         }
+        tail = tail.next;
     }
-    if(!head1) tail.next = head2;
-    else tail.next = head1;
+    tail.next = list1 ?? list2;
 
-    return resHead;
+    return dummy.next;
 }
