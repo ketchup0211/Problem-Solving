@@ -1,6 +1,6 @@
 function mergeTwoLists(list1, list2){
     const dummy = new ListNode();
-    tail = dummy
+    let tail = dummy
 
     while(list1 && list2){
         if(list1.val <= list2.val){

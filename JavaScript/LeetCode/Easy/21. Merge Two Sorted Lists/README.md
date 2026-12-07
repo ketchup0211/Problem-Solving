@@ -4,7 +4,7 @@
 
 ### 성능 요약
 
-메모리: 55.9 MB (Beats 95.61%), 시간: 1 ms (Beats 36.53%), 언어: JavaScript
+메모리: 56.1 MB (Beats 90.08%), 시간: 0 ms (Beats 100.00%), 언어: JavaScript
 
 ### 분류
 
@@ -12,6 +12,6 @@ Linked List, Recursion
 
 ### 제출 일자
 
-2026년 12월 07일 22:19:32
+2026년 12월 07일 22:20:35
 
 > 출처: LeetCode, https://leetcode.com/
