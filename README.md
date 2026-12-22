@@ -4,7 +4,7 @@
 
 2026년 12월 21일부터는 실력을 꾸준히 쌓고 유지하기 위해 **Python으로 하루 최소 1문제**를 풀고 있어요.
 
-컴퓨터 비전·AI 엔지니어를 목표로 하면서 주력 언어를 Python으로 바꿨고, C++로도 종종 풀고 있어요.
+Computer Vision·AI Engineer를 목표로 하면서 주력 언어를 Python으로 바꿨고, C++로도 종종 풀고 있어요.
 
 <p>
   <a href="https://solved.ac/ko/u/ketchup0211"><img src="http://mazassumnida.wtf/api/generate_badge?boj=ketchup0211" alt="solved.ac 프로필"></a>
