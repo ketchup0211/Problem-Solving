@@ -53,11 +53,11 @@ Computer Vision·AI Engineer를 목표로 하면서 주력 언어를 Python으�
 
 | 날짜 | 문제 | 유형 | 배운 점 | 노트 |
 |---|---|---|---|---|
+| 2026-12-23 | [백준 2525 오븐 시계](Python/백준/Bronze/2525.%20오븐%20시계) | 조건문, 입출력 | 시각 계산은 분으로 합쳐 `// 60 % 24`·`% 60`, 입출력 형식을 주석으로 먼저 적고 시작 | [![Notion](https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white)](https://www.notion.so/43f090237aeb81c7ba74fae7cdb5de4d) |
 | 2026-12-22 | [백준 2884 알람 시계](Python/백준/Bronze/2884.%20알람%20시계) | 조건문, 입출력 | 한 줄 두 수는 `map(int, input().split())`, 시간 넘김은 분으로 합쳐 `//`·`%`, 제출 전 예제 전부 돌리기 | [![Notion](https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white)](https://www.notion.so/43e090237aeb81cf9aa1e1515887f5b0) |
 | 2026-12-21 | [백준 2588 곱셈](Python/백준/Bronze/2588.%20곱셈) | 입출력, 문자열 | 자릿수를 다룰 땐 문자열로 받아 `for ch in s[::-1]: int(ch)` | [![Notion](https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white)](https://www.notion.so/43d090237aeb817eb841dffbb53746d4) |
 | 2026-12-21 | [LeetCode 1768 Merge Strings Alternately](Python/LeetCode/Easy/1768.%20Merge%20Strings%20Alternately) | 문자열 | 남은 꼬리는 `s[i:]`, 길게 이어 붙일 땐 리스트에 모아 `"".join()` | [![Notion](https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white)](https://www.notion.so/43d090237aeb818ca757c4d383bccdf8) |
 | 2026-12-21 | [백준 10869 사칙연산](Python/백준/Bronze/10869.%20사칙연산) | 입출력 | 몫은 `//`, 여러 줄 출력은 `print(..., sep="\n")` | [![Notion](https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white)](https://www.notion.so/43d090237aeb8101a368ecabb523fd61) |
-| 2026-12-23 | [백준 2525 오븐 시계](Python/백준/Bronze/2525.%20오븐%20시계) | 조건문·반복문 | 혼자 풀이 | 시각 계산은 분으로 합치기 → //60 %24, %60 | [노션](https://www.notion.so/43f090237aeb81c7ba74fae7cdb5de4d) |
 
 ---
 
