@@ -4,7 +4,7 @@
 
 ### 성능 요약
 
-메모리: 19.2 MB (Beats 23.07%), 시간: 44 ms (Beats 81.70%), 언어: Python
+메모리: 19.3 MB (Beats 23.90%), 시간: 46 ms (Beats 62.96%), 언어: Python
 
 ### 분류
 
@@ -12,6 +12,6 @@ Two Pointers, String
 
 ### 제출 일자
 
-2026년 12월 21일 09:41:22
+2026년 12월 28일 11:50:07
 
 > 출처: LeetCode, https://leetcode.com/
