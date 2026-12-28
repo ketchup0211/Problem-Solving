@@ -1,6 +1,8 @@
-num1 = int(input())
-num2 = input()
+# 1142
+A = input()
+B = input()
 
-for num in num2[::-1]:
-    print(num1 * int(num))
-print(num1*int(num2))
+for num in B[::-1]:
+    print(int(A) * int(num))
+    
+print(int(A) * int(B))
