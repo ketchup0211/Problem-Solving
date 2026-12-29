@@ -12,6 +12,6 @@ Math, String, Euclidean Algorithm, Greatest Common Divisor
 
 ### 제출 일자
 
-2026년 12월 29일 13:59:12
+2026년 12월 29일 14:14:14
 
 > 출처: LeetCode, https://leetcode.com/

@@ -8,9 +8,6 @@ class Solution:
         b = len(str2)
 
         while b != 0:
-            tmp = b
-            b = a % b
-            a = tmp
-        
+            a, b = b, a % b
 
         return str1[:a]
