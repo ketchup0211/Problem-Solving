@@ -4,7 +4,7 @@
 
 ### 성능 요약
 
-메모리: 19.2 MB (Beats 38.11%), 시간: 0 ms (Beats 100.00%), 언어: Python
+메모리: 19.2 MB (Beats 68.76%), 시간: 0 ms (Beats 100.00%), 언어: Python
 
 ### 분류
 
@@ -12,6 +12,6 @@ Math, String, Euclidean Algorithm, Greatest Common Divisor
 
 ### 제출 일자
 
-2026년 12월 29일 14:14:14
+2026년 12월 29일 14:14:50
 
 > 출처: LeetCode, https://leetcode.com/

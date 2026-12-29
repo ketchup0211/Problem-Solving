@@ -6,8 +6,6 @@ class Solution:
 
         a = len(str1)
         b = len(str2)
+    
 
-        while b != 0:
-            a, b = b, a % b
-
-        return str1[:a]
+        return str1[:gcd(a,b)]
