@@ -2,7 +2,7 @@ class Solution:
     def moveZeroes(self, nums: list[int]) -> None:
         """
         Do not return anything, modify nums in-place instead.
-        start -> end : 16:03 -> 16:05
+        start -> end : 16:03 -> 16:06
         """
         read = write = 0
 
