@@ -8,6 +8,5 @@ class Solution:
         
         for read in range(len(nums)):
             if nums[read]:
-                if read != write:
-                    nums[write], nums[read] = nums[read], nums[write]
+                nums[write], nums[read] = nums[read], nums[write]
                 write +=1
