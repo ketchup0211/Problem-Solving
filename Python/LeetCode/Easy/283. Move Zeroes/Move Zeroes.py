@@ -2,15 +2,11 @@ class Solution:
     def moveZeroes(self, nums: list[int]) -> None:
         """
         Do not return anything, modify nums in-place instead.
-        start -> end : 16:03 -> 16:06
+        Follow up: Could you minimize the total number of operations done?
         """
         write = 0
         
         for read in range(len(nums)):
             if nums[read]:
-                nums[write] = nums[read]
+                nums[write], nums[read] = nums[read], nums[write]
                 write +=1
-        
-        nums[write:] = [0] * (len(nums) - write)
-            
-        
