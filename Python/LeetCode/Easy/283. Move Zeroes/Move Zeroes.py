@@ -4,15 +4,13 @@ class Solution:
         Do not return anything, modify nums in-place instead.
         start -> end : 16:03 -> 16:06
         """
-        read = write = 0
-
-        while read < len(nums):
+        write = 0
+        
+        for read in range(len(nums)):
             if nums[read]:
                 nums[write] = nums[read]
                 write +=1
-            read +=1
         
-        for i in range(write, len(nums)):
-            nums[i] = 0
+        nums[write:] = [0] * (len(nums) - write)
             
         
