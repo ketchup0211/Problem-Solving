@@ -4,7 +4,7 @@
 
 ### 성능 요약
 
-메모리: 29.2 MB (Beats 57.78%), 시간: 48 ms (Beats 92.96%), 언어: Python
+메모리: 29.8 MB (Beats 11.66%), 시간: 59 ms (Beats 64.63%), 언어: Python
 
 ### 분류
 
@@ -12,6 +12,6 @@ Array, Sliding Window
 
 ### 제출 일자
 
-2026년 12월 31일 13:42:02
+2026년 12월 31일 13:44:57
 
 > 출처: LeetCode, https://leetcode.com/

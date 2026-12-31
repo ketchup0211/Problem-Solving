@@ -5,8 +5,8 @@ class Solution:
         max_val = curr_sum
 
         for i in range(k, len(nums)):
-            curr_sum = curr_sum + nums[i] - nums[i-k]
-            max_val = curr_sum if curr_sum >= max_val else max_val
+            curr_sum += nums[i] - nums[i-k]
+            max_val = max(curr_sum, max_val)
 
 
         return max_val / k
